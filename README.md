@@ -1,4 +1,3 @@
-# WEB_PETUALANGAN
 <!DOCTYPE html>
 <html lang="id"><head><meta charset="utf-8">
 <title>Petualangan 4Q</title>
@@ -426,4 +425,3 @@ m.textContent='Selesai.'}catch(e){m.textContent=e&&e.code=='declined'?'Penyimpan
 Q=PK[(S.id&&S.id.paket)||'A']||QA;
 draw();
 </script></body></html>
-WEB_IQ
